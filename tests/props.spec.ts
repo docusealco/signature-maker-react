@@ -14,7 +14,7 @@ const STRING_PROPS = [
 	'saveButtonClass',
 	'saveButtonStyle',
 	'saveButtonDisabledClass',
-	'saveButtonsDisabledStyle',
+	'saveButtonDisabledStyle',
 	'undoButtonText',
 	'undoButtonClass',
 	'undoButtonStyle',
@@ -45,9 +45,7 @@ const STRING_PROPS = [
 	'uploadTypeButtonActiveStyle',
 ]
 
-const ATTRIBUTE_OVERRIDES: Record<string, string> = { saveButtonsDisabledStyle: 'data-save-button-disabled-style' }
-
-const attributeName = (prop: string) => ATTRIBUTE_OVERRIDES[prop] || `data-${prop.replace(/[A-Z]/g, (char) => `-${char.toLowerCase()}`)}`
+const attributeName = (prop: string) => `data-${prop.replace(/[A-Z]/g, (char) => `-${char.toLowerCase()}`)}`
 
 test.beforeAll(async () => {
 	await build({

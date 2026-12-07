@@ -23,7 +23,7 @@ function App() {
 				saveButtonText={label}
 				saveButtonClass="btn"
 				saveButtonDisabledClass="btn-disabled"
-				saveButtonsDisabledStyle="opacity: 0.5;"
+				saveButtonDisabledStyle="opacity: 0.5;"
 				onSave={(detail: SignatureDetail) => events.push({ type: 'save', base64: detail.base64 })}
 				onChange={(detail: SignatureDetail) => events.push({ type: 'change', base64: detail.base64 })}
 				{...((window as any).props || {})}

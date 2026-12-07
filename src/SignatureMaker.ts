@@ -18,7 +18,7 @@ export interface SignatureMakerProps {
 	saveButtonClass?: string
 	saveButtonStyle?: string
 	saveButtonDisabledClass?: string
-	saveButtonsDisabledStyle?: string
+	saveButtonDisabledStyle?: string
 	undoButtonText?: string
 	undoButtonClass?: string
 	undoButtonStyle?: string
@@ -53,9 +53,7 @@ export interface SignatureMakerProps {
 	onChange?: (detail: SignatureDetail) => void
 }
 
-const ATTRIBUTE_OVERRIDES: Record<string, string> = { saveButtonsDisabledStyle: 'data-save-button-disabled-style' }
-
-const toAttributeName = (prop: string) => ATTRIBUTE_OVERRIDES[prop] || `data-${prop.replace(/[A-Z]/g, (char) => `-${char.toLowerCase()}`)}`
+const toAttributeName = (prop: string) => `data-${prop.replace(/[A-Z]/g, (char) => `-${char.toLowerCase()}`)}`
 
 export const SignatureMaker = forwardRef<SignatureMakerElement, SignatureMakerProps>(function SignatureMaker(
 	{ className, style, onSave, onChange, ...options },

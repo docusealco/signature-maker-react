@@ -155,7 +155,7 @@ Styles: every element below accepts `<element>Class` and `<element>Style` (a CSS
 
 | Element | State variants |
 |---|---|
-| `saveButton` | `saveButtonDisabledClass`, `saveButtonsDisabledStyle` |
+| `saveButton` | `saveButtonDisabledClass`, `saveButtonDisabledStyle` |
 | `drawTypeButton`, `textTypeButton`, `uploadTypeButton` | `ActiveClass`, `ActiveStyle` |
 | `undoButton`, `clearButton`, `textInput`, `canvas`, `typeButtonsContainer`, `controlButtonsContainer` | |
 
